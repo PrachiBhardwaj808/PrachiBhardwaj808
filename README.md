@@ -3,10 +3,6 @@
 
 <h1 align="center">Hi I'm <span style="color:#00A3FF">Prachi Bhardwaj </span></h1>
 
-<p align="center">
-   Frontend  Developer  <br/>
-   B.E. CSE @ Chitkara University
-</p>
 
 <!--<p align="center">
   <a href="https://www.linkedin.com/in/prachi-bhardwaj-bb0083346/" target="_blank">
