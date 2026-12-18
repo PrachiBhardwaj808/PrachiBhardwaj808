@@ -29,15 +29,8 @@
 
 ### About Me
 
-<img align="right" width="280" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrachiBhardwaj808&layout=compact&hide_border=true&bg_color=0B1020&title_color=60A5FA&text_color=CBD5E1&langs_count=6" />
-
 Computer Science undergraduate focused on **full-stack development, backend engineering, and building practical software solutions.**
 
-- Developing my skills in the **MERN stack**.
-- Strong interest in **Java, Data Structures & Algorithms, and DBMS**.
-- Exploring backend architecture, REST APIs, and database design.
-- Building real-world projects and participating in hackathons.
-- Interested in writing clean, maintainable, and scalable code.
 
 <br clear="right"/>
 
