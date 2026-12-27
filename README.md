@@ -6,7 +6,7 @@
 
 ---
 
-### `$ ./about-me`
+### About me
 
 ```console
 prachi@github:~$ ./about-me
