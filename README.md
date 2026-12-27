@@ -21,7 +21,7 @@ prachi@github:~$ ./about-me
 
 ---
 
-### `$ find ./open-source -type contribution`
+### Open Source
 
 [![Merged PRs](https://img.shields.io/badge/MERGED_PRS-2-1F232C?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=161B22)](https://github.com/pulls?q=is%3Apr+author%3APrachiBhardwaj808+is%3Amerged)
 [![All PRs](https://img.shields.io/badge/VIEW-ALL%20PRS-1F232C?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=161B22)](https://github.com/pulls?q=is%3Apr+author%3APrachiBhardwaj808)
@@ -29,7 +29,7 @@ prachi@github:~$ ./about-me
 
 ---
 
-### `$ ls ./tech-stack`
+### Tech Stack
 
 <table width="100%">
 <tr>
@@ -82,7 +82,7 @@ prachi@github:~$ ./about-me
 
 ---
 
-### `$ git stats`
+### Git Stats
 
 <div align="center">
 
@@ -93,7 +93,12 @@ prachi@github:~$ ./about-me
 
 ---
 
-### `$ connect --with-me`
+
+
+
+
+
+###  Connect with me 
 
 <div align="center">
 
@@ -107,10 +112,5 @@ prachi@github:~$ ./about-me
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=550&lines=less+talk%2C+more+builds.;curiosity+is+my+favorite+dependency.;exit+0%3B+keep+creating." alt="Closing message" />
 
-<br/>
 
-<img src="https://komarev.com/ghpvc/?username=PrachiBhardwaj808&style=flat&color=161B22&label=PROFILE+VISITS" alt="Profile visits" />
-
-</div>
